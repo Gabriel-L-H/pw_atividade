@@ -2,58 +2,44 @@ import React from 'react';
 import { Avatar } from 'primereact/avatar';
 import { Button } from 'primereact/button';
 import { Card } from 'primereact/card';
-import Curriculo from '../../assets/Curriculo_Kaya_Haufe.pdf';
-import profileImage from '../../assets/profile.jpeg';
 
 export default function Sobre() {
   const footer = (
     <div className="flex flex-column align-items-center">
-      <Avatar image={profileImage} size="xlarge" shape="circle" />
-      <span className="mt-3">Desenvolvido por Kayã Haufe.</span>
-
-      <div className="sobre-footer-actions">
-        <a href="https://www.linkedin.com/in/kayahaufe" target="_blank" rel="noreferrer">
-          <Button label="LinkedIn" icon="pi pi-linkedin" className="linkedin-button" />
-        </a>
-
-        <a href={Curriculo} download="Curriculo_Kaya_Haufe.pdf">
-          <Button label="Curriculo" icon="pi pi-download" className="p-button-success" />
-        </a>
-      </div>
+      <span className="mt-3">Desenvolvido por Gabriel de Jesus, Gabriel Leme, Clara Landucci, Murilo Lima e Rafael Tosti .</span>
     </div>
   );
 
   return (
     <div className="sobre flex justify-content-center align-items-center">
       <Card
-        title="Aplicacao de Gestao de Empresas Externas e Parceiros"
+        title="Porto Ajuda: Desenvolvimento de site para divulgação de ONGs"
         footer={footer}
       >
         <section>
           <h2>Visao Geral</h2>
           <p>
-            A aplicacao de <strong>Gestao de Empresas Externas e Parceiros</strong> foi criada para
-            organizar o cadastro e a manutencao de empresas externas e parceiros. O sistema oferece
-            listagem, criacao, edicao, exclusao, busca e paginacao em uma interface unica.
+            A aplicacao  <strong>Porto Ajuda </strong> foi criada para divulgar ONGs locais e ajudar a 
+            trazer maior visibilidade para iniciativas sociais
           </p>
         </section>
 
         <section>
           <h2>Tecnologias Utilizadas</h2>
           <ul>
-            <li>React para a construcao da interface do usuario</li>
-            <li>PrimeReact e PrimeFlex para componentes e layout</li>
-            <li>Axios para integracao com APIs REST</li>
-            <li>Vite para desenvolvimento e build da aplicacao</li>
+            <li>PostgreeSQL</li>
+            <li>JAVA</li>
+            <li>HTML, CSS e Java Script</li>
+            <li>Spring Boot</li>
           </ul>
         </section>
 
         <section>
           <h2>Funcionalidades Principais</h2>
           <ul>
-            <li>Cadastro e edicao de parceiros</li>
-            <li>Cadastro e edicao de empresas externas</li>
-            <li>Busca global nas listagens</li>
+            <li>Filtragem de ONGs</li>
+            <li>Postagem e edicao de iniciativas</li>
+            <li>Busca global nas ONGs</li>
             <li>Paginacao para grandes volumes de dados</li>
           </ul>
         </section>

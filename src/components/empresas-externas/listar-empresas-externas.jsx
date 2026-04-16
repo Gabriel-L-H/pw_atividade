@@ -48,7 +48,7 @@ export default function ListarEmpresasExternas() {
       toast.current?.show({
         severity: 'error',
         summary: 'Erro',
-        detail: 'Nao foi possivel carregar as empresas externas.',
+        detail: 'Nao foi possivel carregar as ONGs externas.',
         life: 3000,
       });
     } finally {
@@ -214,8 +214,8 @@ export default function ListarEmpresasExternas() {
   const header = (
     <div className="page-toolbar">
       <div>
-        <h2 className="page-title">Empresas Externas</h2>
-        <span className="muted-value">Gerencie empresas externas e acompanhe o status delas.</span>
+        <h2 className="page-title">Iniciativas Sociais</h2>
+        <span className="muted-value">Gerencie iniciativas  e acompanhe o status delas.</span>
       </div>
 
       <div className="toolbar-actions">
@@ -227,7 +227,7 @@ export default function ListarEmpresasExternas() {
             placeholder="Buscar..."
           />
         </span>
-        <Button label="Adicionar Empresa" icon="pi pi-plus" severity="success" onClick={openNew} />
+        <Button label="Adicionar Iniciativas Sociais" icon="pi pi-plus" severity="success" onClick={openNew} />
       </div>
     </div>
   );
@@ -284,15 +284,15 @@ export default function ListarEmpresasExternas() {
           onPage={(event) => updatePagination(event.page, event.rows)}
           rowsPerPageOptions={ROWS_PER_PAGE_OPTIONS}
           paginatorTemplate="FirstPageLink PrevPageLink PageLinks NextPageLink LastPageLink CurrentPageReport RowsPerPageDropdown"
-          currentPageReportTemplate="{first} ao {last} de {totalRecords} empresas"
-          emptyMessage="Nenhuma empresa encontrada."
+          currentPageReportTemplate="{first} ao {last} de {totalRecords} Iniciativas"
+          emptyMessage="Nenhuma Iniciativa encontrada."
           responsiveLayout="scroll"
           stripedRows
         >
           <Column field="id" header="Codigo" sortable style={{ minWidth: '8rem' }} />
           <Column field="name" header="Nome" sortable style={{ minWidth: '12rem' }} />
           <Column field="companyName" header="Empresa" sortable style={{ minWidth: '14rem' }} />
-          <Column field="collaboratorsCount" header="N de Colaboradores" sortable style={{ minWidth: '12rem' }} />
+          <Column field="collaboratorsCount" header="N de Doações" sortable style={{ minWidth: '12rem' }} />
           <Column field="isActive" header="Status" body={statusBodyTemplate} sortable style={{ minWidth: '10rem' }} />
           <Column body={actionBodyTemplate} style={{ minWidth: '8rem' }} />
         </DataTable>

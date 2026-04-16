@@ -224,8 +224,8 @@ export default function ListarParceiros() {
   const header = (
     <div className="page-toolbar">
       <div>
-        <h2 className="page-title">Parceiros</h2>
-        <span className="muted-value">Cadastro, consulta e manutencao dos parceiros.</span>
+        <h2 className="page-title">ONGs</h2>
+        <span className="muted-value">Cadastro, consulta e manutencao das ONGs.</span>
       </div>
 
       <div className="toolbar-actions">
@@ -237,7 +237,7 @@ export default function ListarParceiros() {
             placeholder="Buscar..."
           />
         </span>
-        <Button label="Adicionar Parceiro" icon="pi pi-plus" severity="success" onClick={openNew} />
+        <Button label="Adicionar ONG" icon="pi pi-plus" severity="success" onClick={openNew} />
       </div>
     </div>
   );
@@ -295,7 +295,7 @@ export default function ListarParceiros() {
           rowsPerPageOptions={ROWS_PER_PAGE_OPTIONS}
           paginatorTemplate="FirstPageLink PrevPageLink PageLinks NextPageLink LastPageLink CurrentPageReport RowsPerPageDropdown"
           currentPageReportTemplate="{first} ao {last} de {totalRecords} parceiros"
-          emptyMessage="Nenhum parceiro encontrado."
+          emptyMessage="Nenhuma ONG encontrada."
           responsiveLayout="scroll"
           stripedRows
         >
